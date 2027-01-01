@@ -11,6 +11,8 @@ on:
 
 jobs:
   update-openwrt:
+    permissions:
+      contents: write
     runs-on: ubuntu-22.04
     env:
       COMMIT_NAME: Gluon CI Bot
